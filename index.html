@@ -239,7 +239,7 @@
   <div class="max-w-[1180px] mx-auto px-5">
     <div class="reveal opacity-0 translate-y-3 transition-all duration-700 ease-out motion-reduce:transition-none motion-reduce:opacity-100 motion-reduce:translate-y-0 mb-11">
       <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.1em] text-accent dark:text-accent-bright bg-accent/10 dark:bg-accent-bright/10 rounded-full px-3.5 py-1.5 mb-3.5" data-en="Selected work">Proyectos</span>
-      <h2 class="font-display font-semibold text-[1.65rem] sm:text-[2rem] lg:text-[2.35rem]" data-en="Three institutions, three systems in production">Tres instituciones, tres sistemas en producción</h2>
+      <h2 class="font-display font-semibold text-[1.65rem] sm:text-[2rem] lg:text-[2.35rem]" data-en="Four real clients, four custom builds">Cuatro clientes reales, cuatro proyectos a medida</h2>
     </div>
 
     <!--
@@ -249,51 +249,80 @@
     -->
 
     <article class="reveal opacity-0 translate-y-3 transition-all duration-700 ease-out motion-reduce:transition-none motion-reduce:opacity-100 motion-reduce:translate-y-0 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center mb-20">
-      <div class="group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-xl hover:-translate-y-1 transition-transform">
-        <img class="w-full aspect-[16/11] object-cover transition-transform duration-500 group-hover:scale-[1.045]" src="imagenes/ihub-captura.png" alt="Pantalla del sistema de asistencia por reconocimiento facial del iHUB">
-      </div>
+      <a href="https://sabor-a-gol.vercel.app" target="_blank" rel="noopener" aria-label="Abrir el sitio de Sabor a Gol" class="group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-xl hover:-translate-y-1 transition-transform block">
+        <img class="w-full aspect-[16/11] object-cover object-top transition-transform duration-500 group-hover:scale-[1.045]" src="imagenes/sabor-a-gol-captura.jpg" alt="Página de inicio y carta digital del restaurante Sabor a Gol" loading="lazy">
+      </a>
       <div>
-        <div class="inline-flex items-center gap-1.5 text-[12.5px] font-bold uppercase tracking-wide text-accent dark:text-accent-bright mb-4 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent dark:before:bg-accent-bright" data-en="iHUB UNHEVAL, national university">iHUB UNHEVAL, universidad nacional</div>
-        <h3 class="font-display font-semibold text-2xl mb-2" data-en="Facial recognition attendance">Asistencia por reconocimiento facial</h3>
-        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="The innovation hub of Universidad Nacional Hermilio Valdizán logged entries on paper. Counting who actually used the space, and when, meant transcribing sheets by hand at the end of each month.">
-          El centro de innovación de la Universidad Nacional Hermilio Valdizán registraba los ingresos en papel. Saber quién usaba realmente el espacio, y cuándo, significaba transcribir hojas a mano a fin de mes.
+        <div class="inline-flex items-center gap-1.5 text-[12.5px] font-bold uppercase tracking-wide text-accent dark:text-accent-bright mb-4 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent dark:before:bg-accent-bright" data-en="Sabor a Gol, grill and sports restaurant">Sabor a Gol, restaurante y parrillas</div>
+        <h3 class="font-display font-semibold text-2xl mb-2" data-en="Digital menu with an admin panel">Carta digital con panel de administración</h3>
+        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="The menu changes every day of the week, and customers had no way of knowing what was available, or what had already sold out, before ordering.">
+          La carta cambia según el día de la semana, y los clientes no tenían forma de saber qué había disponible, o qué ya se había agotado, antes de pedir.
         </p>
-        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="I built a system that recognises each person from the browser camera. No dedicated hardware, no badges to lose. People self register once, and the admin panel gives attendance by person, by day and by period.">
-          Construí un sistema que reconoce a cada persona desde la cámara del navegador. Sin hardware dedicado y sin credenciales que perder. La persona se registra una vez y el panel de administración entrega la asistencia por persona, por día y por periodo.
+        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="I built a public menu that opens on today's dishes, with search and a photo for each plate, plus a panel any staff member can use from their phone: mark a dish as sold out with one tap, change prices, plan the week and manage who has access.">
+          Construí una carta pública que se abre en los platos de hoy, con buscador y foto de cada plato, y un panel que cualquier persona del equipo usa desde el celular: marcar un plato como agotado con un toque, cambiar precios, armar la semana y gestionar quién tiene acceso.
         </p>
-        <div class="border-l-[3px] border-accent dark:border-accent-bright bg-accent/10 dark:bg-accent-bright/10 rounded-r-lg px-4 py-2.5 my-5 text-[15.5px] [&_strong]:text-slate-900 dark:[&_strong]:text-white [&_strong]:font-semibold" data-en="<strong>Result:</strong> entry now takes 1 to 2 seconds per person and the monthly report comes out of the system instead of being typed up by hand.">
-          <strong>Resultado:</strong> el ingreso toma de 1 a 2 segundos por persona y el reporte mensual sale del sistema en lugar de escribirse a mano.
+        <div class="border-l-[3px] border-accent dark:border-accent-bright bg-accent/10 dark:bg-accent-bright/10 rounded-r-lg px-4 py-2.5 my-5 text-[15.5px] [&_strong]:text-slate-900 dark:[&_strong]:text-white [&_strong]:font-semibold" data-en="<strong>Result:</strong> the menu customers see is always the one for that day, and the team updates it themselves without calling anyone.">
+          <strong>Resultado:</strong> la carta que ve el cliente es siempre la del día, y el propio equipo la actualiza sin depender de nadie.
         </div>
         <div class="flex flex-wrap gap-1.5">
-          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">Python</span>
-          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">Flask</span>
-          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400" data-en="Facial recognition">Reconocimiento facial</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">React</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">Supabase</span>
           <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">PostgreSQL</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">Vercel</span>
         </div>
+        <a href="https://sabor-a-gol.vercel.app" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 whitespace-nowrap font-semibold text-[15px] rounded-xl px-5 py-3 text-white bg-gradient-to-br from-accent to-orange-400 dark:from-accent-bright dark:to-orange-300 shadow-lg shadow-accent/30 hover:brightness-105 hover:-translate-y-0.5 active:translate-y-px transition" data-en='See it live <i class="ph-thin ph-arrow-up-right"></i>'>Ver el sitio en vivo <i class="ph-thin ph-arrow-up-right"></i></a>
       </div>
     </article>
 
     <article class="reveal opacity-0 translate-y-3 transition-all duration-700 ease-out motion-reduce:transition-none motion-reduce:opacity-100 motion-reduce:translate-y-0 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center mb-20">
-      <div class="group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-xl hover:-translate-y-1 transition-transform lg:order-2">
-        <img class="w-full aspect-[16/11] object-cover transition-transform duration-500 group-hover:scale-[1.045]" src="imagenes/xiabox-captura.png" alt="Catálogo de la tienda en línea Xiabox">
-      </div>
+      <a href="https://inpesa-catalogo.vercel.app" target="_blank" rel="noopener" aria-label="Abrir el sitio de IMPESA" class="group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-xl hover:-translate-y-1 transition-transform lg:order-2 block">
+        <img class="w-full aspect-[16/11] object-cover object-top transition-transform duration-500 group-hover:scale-[1.045]" src="imagenes/impesa-captura.jpg" alt="Portada del catálogo de acabados de IMPESA" loading="lazy">
+      </a>
       <div>
-        <div class="inline-flex items-center gap-1.5 text-[12.5px] font-bold uppercase tracking-wide text-accent dark:text-accent-bright mb-4 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent dark:before:bg-accent-bright" data-en="Xiabox, consumer electronics retailer">Xiabox, tienda de tecnología</div>
-        <h3 class="font-display font-semibold text-2xl mb-2" data-en="Online store with nationwide shipping">Tienda en línea con envíos a todo el Perú</h3>
-        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="Xiabox sold Xiaomi phones and accessories entirely through WhatsApp and social media. Every single order was a manual conversation, and nobody searching for a Xiaomi in Peru could find them.">
-          Xiabox vendía celulares Xiaomi y accesorios íntegramente por WhatsApp y redes sociales. Cada pedido era una conversación manual, y quien buscaba un Xiaomi en el Perú no los encontraba.
+        <div class="inline-flex items-center gap-1.5 text-[12.5px] font-bold uppercase tracking-wide text-accent dark:text-accent-bright mb-4 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent dark:before:bg-accent-bright" data-en="IMPESA, building finishes showroom">IMPESA, acabados para construcción</div>
+        <h3 class="font-display font-semibold text-2xl mb-2" data-en="Product catalogue with WhatsApp quotes">Catálogo de productos con cotización por WhatsApp</h3>
+        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="IMPESA sells tiles, porcelain, sanitaryware and taps from several brands. Customers had to ask over chat for every model, size and price, one by one.">
+          IMPESA vende cerámicos, porcelanatos, sanitarios y grifería de varias marcas. El cliente tenía que preguntar por chat cada modelo, formato y precio, uno por uno.
         </p>
-        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="I built the full store: catalogue, cart, checkout and nationwide shipping, with the product pages structured so they rank for the searches their customers actually type.">
-          Construí la tienda completa: catálogo, carrito, pago y envíos a todo el país, con las fichas de producto estructuradas para posicionar en las búsquedas que sus clientes realmente escriben.
+        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="I built an online showroom with filters by category, brand, size and finish, a calculator that turns square metres into boxes, and a WhatsApp button that sends the model and quantity already written. The owner manages products, photos and prices from an admin panel.">
+          Construí un showroom en línea con filtros por categoría, marca, formato y acabado, una calculadora que convierte metros cuadrados en cajas y un botón de WhatsApp que envía el modelo y la cantidad ya escritos. El encargado gestiona productos, fotos y precios desde un panel de administración.
         </p>
-        <div class="border-l-[3px] border-accent dark:border-accent-bright bg-accent/10 dark:bg-accent-bright/10 rounded-r-lg px-4 py-2.5 my-5 text-[15.5px] [&_strong]:text-slate-900 dark:[&_strong]:text-white [&_strong]:font-semibold" data-en="<strong>Result:</strong> orders now arrive complete instead of over chat, and organic traffic went from zero to more than 200 visits a day.">
-          <strong>Resultado:</strong> los pedidos llegan completos en lugar de por chat, y el tráfico orgánico pasó de cero a más de 200 visitas orgánicas al día.
+        <div class="border-l-[3px] border-accent dark:border-accent-bright bg-accent/10 dark:bg-accent-bright/10 rounded-r-lg px-4 py-2.5 my-5 text-[15.5px] [&_strong]:text-slate-900 dark:[&_strong]:text-white [&_strong]:font-semibold" data-en="<strong>Result:</strong> the catalogue launched with 1,196 real products from Celima, San Lorenzo, Trebol, FV and Fratelli, and quote requests now arrive with the model and quantity already filled in.">
+          <strong>Resultado:</strong> el catálogo salió con 1196 productos reales de Celima, San Lorenzo, Trebol, FV y Fratelli, y las consultas llegan con el modelo y la cantidad ya indicados.
         </div>
         <div class="flex flex-wrap gap-1.5">
           <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">PHP</span>
-          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">MySQL</span>
-          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400" data-en="Technical SEO">SEO técnico</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">PostgreSQL</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">Docker</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400" data-en="Admin panel">Panel de administración</span>
         </div>
+        <a href="https://inpesa-catalogo.vercel.app" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 whitespace-nowrap font-semibold text-[15px] rounded-xl px-5 py-3 text-white bg-gradient-to-br from-accent to-orange-400 dark:from-accent-bright dark:to-orange-300 shadow-lg shadow-accent/30 hover:brightness-105 hover:-translate-y-0.5 active:translate-y-px transition" data-en='See it live <i class="ph-thin ph-arrow-up-right"></i>'>Ver el sitio en vivo <i class="ph-thin ph-arrow-up-right"></i></a>
+      </div>
+    </article>
+
+    <article class="reveal opacity-0 translate-y-3 transition-all duration-700 ease-out motion-reduce:transition-none motion-reduce:opacity-100 motion-reduce:translate-y-0 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center mb-20">
+      <a href="https://alexbera21.github.io/san-juan-1-lealtad/" target="_blank" rel="noopener" aria-label="Abrir el sitio de San Juan 1 Lealtad" class="group rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-xl hover:-translate-y-1 transition-transform block">
+        <img class="w-full aspect-[16/11] object-cover object-top transition-transform duration-500 group-hover:scale-[1.045]" src="imagenes/san-juan-captura.jpg" alt="Página de inicio de la Cofradía de Negritos San Juan 1 Lealtad" loading="lazy">
+      </a>
+      <div>
+        <div class="inline-flex items-center gap-1.5 text-[12.5px] font-bold uppercase tracking-wide text-accent dark:text-accent-bright mb-4 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent dark:before:bg-accent-bright" data-en="San Juan 1 Lealtad, Negritos brotherhood in Huánuco">San Juan 1 Lealtad, cofradía de Negritos de Huánuco</div>
+        <h3 class="font-display font-semibold text-2xl mb-2" data-en="Website in five languages">Sitio web en cinco idiomas</h3>
+        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="The brotherhood has danced the Negritos de Huánuco since 1989, but its history, its programme and the way to join only circulated by word of mouth and on social media.">
+          La cofradía baila la danza de los Negritos de Huánuco desde 1989, pero su historia, su programa y la forma de unirse solo circulaban de boca en boca y por redes sociales.
+        </p>
+        <p class="text-slate-500 dark:text-slate-400 text-[15.5px] mb-3.5" data-en="I designed a site with their history, the festival programme by day, a photo gallery and a join form that goes straight to WhatsApp. It is available in Spanish, English, Italian, Chinese and Quechua, and remembers the language each visitor picks.">
+          Diseñé un sitio con su historia, el programa de la festividad por día, una galería de fotos y un formulario para unirse que llega directo a WhatsApp. Está en español, inglés, italiano, chino y quechua, y recuerda el idioma que elige cada visitante.
+        </p>
+        <div class="border-l-[3px] border-accent dark:border-accent-bright bg-accent/10 dark:bg-accent-bright/10 rounded-r-lg px-4 py-2.5 my-5 text-[15.5px] [&_strong]:text-slate-900 dark:[&_strong]:text-white [&_strong]:font-semibold" data-en="<strong>Result:</strong> the brotherhood now has a home of its own on the web, one that visitors and dancers from abroad can read in their own language.">
+          <strong>Resultado:</strong> la cofradía tiene ahora un espacio propio en internet, que visitantes y danzantes de otros países pueden leer en su idioma.
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">HTML</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">CSS</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400">JavaScript</span>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400" data-en="Multilingual">Multilenguaje</span>
+        </div>
+        <a href="https://alexbera21.github.io/san-juan-1-lealtad/" target="_blank" rel="noopener" class="mt-6 inline-flex items-center gap-2 whitespace-nowrap font-semibold text-[15px] rounded-xl px-5 py-3 text-white bg-gradient-to-br from-accent to-orange-400 dark:from-accent-bright dark:to-orange-300 shadow-lg shadow-accent/30 hover:brightness-105 hover:-translate-y-0.5 active:translate-y-px transition" data-en='See it live <i class="ph-thin ph-arrow-up-right"></i>'>Ver el sitio en vivo <i class="ph-thin ph-arrow-up-right"></i></a>
       </div>
     </article>
 
